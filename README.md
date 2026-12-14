@@ -39,7 +39,8 @@ A few words in the blocklist also appear in Malaysian dictionaries as rare or li
 - Words with -nya, -ku, -mu, -lah, -kah or -pun attached, except a few set adverbs (*akhirnya*, *sebenarnya*).
 - Words used only in a regional dialect (Kelantan, Sabah, Sarawak and so on). Also archaic and very obscure words, even when a dictionary lists them. Less common words that people still recognise are in `rare-words.txt`.
 - Words with fewer than 3 letters. `everyday.txt` and `extra-five-letter.txt` also stop at 8 letters; the other files have no limit.
-- Outside `sensitive-words.txt`: rude and sexual words and slurs. In `everyday.txt` only: and a few words that are unkind as puzzle answers (*babi*, *anjing*, *bodoh*, *bunuh*, *mati*, *darah*).
+- Rude and sexual words and slurs, except in `sensitive-words.txt`.
+- In `everyday.txt` only: a few words that are unkind as puzzle answers (*babi*, *anjing*, *bodoh*, *bunuh*, *mati*, *darah*).
 
 ## How it was made
 
