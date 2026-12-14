@@ -57,16 +57,16 @@ A few words in the blocklist also appear in Malaysian dictionaries as rare or li
 - Affixed forms cover the forms in common use, not every combination the grammar allows.
 - Some colloquial forms sit alongside the standard ones (*dulu* and *dahulu*, *saja* and *sahaja*).
 
-Corrections and additions are welcome: open an issue or a pull request, and say for each word whether it's missing, Indonesian, misspelt or too obscure.
+Corrections and additions are welcome: open an issue or a pull request, and say for each word whether it's missing, Indonesian, misspelt or too obscure. Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) first.
 
 ## Licence
 
-The word lists `everyday.txt`, `more-roots.txt`, `affixed-forms.txt`, `rare-words.txt`, `sensitive-words.txt` and `indonesian-blocklist.txt` are © dhiyafaris and released under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may use, share and change them for any purpose, including commercial use, as long as you give credit.
+The word lists `everyday.txt`, `more-roots.txt`, `affixed-forms.txt`, `rare-words.txt`, `sensitive-words.txt` and `indonesian-blocklist.txt` are © dhiyafaris and contributors, and released under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may use, share and change them for any purpose, including commercial use, as long as you give credit.
 
 `extra-five-letter.txt`, and part of `more-roots.txt` and `affixed-forms.txt`, are selected from Wordnet Bahasa, whose authors say to "feel free to use the wordnet in any way you please". These selections are shared under CC BY 4.0 too; please also credit Wordnet Bahasa when you use them.
 
 Suggested credit:
 
-> Malaysian Malay word list by dhiyafaris, CC BY 4.0. Includes words selected from Wordnet Bahasa (Nanyang Technological University).
+> Malaysian Malay word list by dhiyafaris and contributors, CC BY 4.0. Includes words selected from Wordnet Bahasa (Nanyang Technological University).
 
 The full licence text is in [`LICENSE`](LICENSE). The licence covers the whole folder; the copyright line and the Wordnet Bahasa credit above are the attribution it asks for.
