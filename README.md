@@ -64,10 +64,10 @@ Corrections and additions are welcome: open an issue or a pull request, and say 
 
 The word lists `everyday.txt`, `more-roots.txt`, `affixed-forms.txt`, `rare-words.txt`, `sensitive-words.txt` and `indonesian-blocklist.txt` are © dhiyafaris and contributors, and released under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may use, share and change them for any purpose, including commercial use, as long as you give credit.
 
-`extra-five-letter.txt`, and part of `more-roots.txt` and `affixed-forms.txt`, are selected from Wordnet Bahasa, whose authors say to "feel free to use the wordnet in any way you please". These selections are shared under CC BY 4.0 too; please also credit Wordnet Bahasa when you use them.
+`extra-five-letter.txt`, and part of `more-roots.txt` and `affixed-forms.txt`, are selected from Wordnet Bahasa, which is released under the MIT licence. These selections are shared under CC BY 4.0 too. Wordnet Bahasa's copyright and permission notice is in [`LICENSE-WORDNET-BAHASA.txt`](LICENSE-WORDNET-BAHASA.txt): please keep that file with the word lists when you share them, and credit Wordnet Bahasa.
 
 Suggested credit:
 
 > Malaysian Malay word list by dhiyafaris and contributors, CC BY 4.0. Includes words selected from Wordnet Bahasa (Nanyang Technological University).
 
-The full licence text is in [`LICENSE`](LICENSE). The licence covers the whole folder; the copyright line and the Wordnet Bahasa credit above are the attribution it asks for.
+The full licence text is in [`LICENSE`](LICENSE). The licence covers the whole folder; the copyright line and the Wordnet Bahasa credit above are the attribution it asks for. The Wordnet Bahasa notice is in [`LICENSE-WORDNET-BAHASA.txt`](LICENSE-WORDNET-BAHASA.txt).
